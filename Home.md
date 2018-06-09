@@ -12,8 +12,8 @@ Welcome to the ChitChat wiki!
 * Introduction
 * Installation
 * Usage
-* Tutorial Part 1
-* Tutorial Part 2
+* [Tutorial Part 1](https://github.com/andyk1278/chitchat/wiki/ChitChat-Tutorial-Part-1)
+* [Tutorial Part 2](https://github.com/andyk1278/chitchat/wiki/ChitChat-Tutorial-Part-2)
 
 ***
 ## Introduction
